@@ -1,0 +1,296 @@
+.git-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+
+.git-section {
+  padding: 11px;
+}
+
+.git-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.git-note {
+  color: var(--faint);
+  font-size: 8.5px;
+  white-space: nowrap;
+}
+
+.staged-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 132px;
+  margin-bottom: 8px;
+  overflow-y: auto;
+}
+
+.staged-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 6px;
+  border: 1px solid rgba(34, 197, 94, 0.14);
+  border-radius: 8px;
+  background: rgba(34, 197, 94, 0.05);
+}
+
+.staged-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.staged-copy strong {
+  display: block;
+  overflow: hidden;
+  font-size: 10.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.staged-copy span {
+  display: block;
+  overflow: hidden;
+  margin-top: 1px;
+  color: var(--faint);
+  font-size: 8.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unstage-btn {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: rgba(2, 6, 23, 0.4);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.unstage-btn:hover {
+  border-color: rgba(248, 113, 113, 0.3);
+  color: #fca5a5;
+}
+
+.mini-empty {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 8px;
+  padding: 7px;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  color: var(--faint);
+  font-size: 9.5px;
+  line-height: 1.45;
+}
+
+.mini-empty p {
+  margin: 0;
+}
+
+.mini-empty code {
+  color: var(--muted);
+}
+
+.message-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.message-field > span {
+  color: var(--muted);
+  font-size: 9.5px;
+  font-weight: 600;
+}
+
+.message-field input {
+  padding: 7px 9px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  background: rgba(2, 6, 23, 0.55);
+  color: var(--text);
+  font-size: 11.5px;
+}
+
+.message-field input:focus {
+  border-color: rgba(34, 197, 94, 0.4);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.08);
+}
+
+.message-field input:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.history-section {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.commit-list {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-right: 2px;
+  overflow-y: auto;
+}
+
+.commit-card {
+  padding: 7px 8px;
+  border: 1px solid rgba(34, 197, 94, 0.14);
+  border-radius: 8px;
+  background: rgba(34, 197, 94, 0.04);
+}
+
+.commit-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.commit-top code {
+  color: #86efac;
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+
+.commit-badge {
+  padding: 2px 5px;
+  border-radius: 999px;
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.commit-badge.local {
+  background: rgba(245, 158, 11, 0.1);
+  color: #fcd34d;
+}
+
+.commit-badge.cloud {
+  background: rgba(56, 189, 248, 0.1);
+  color: #7dd3fc;
+}
+
+.commit-card strong {
+  display: block;
+  margin-top: 3px;
+  color: #e2e8f0;
+  font-size: 10.5px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.commit-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 4px;
+}
+
+.commit-files span {
+  padding: 2px 4px;
+  border-radius: 4px;
+  background: rgba(148, 163, 184, 0.08);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+
+.commit-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 4px;
+  color: var(--faint);
+  font-size: 8px;
+}
+
+.remote-card {
+  padding: 9px 11px;
+}
+
+.remote-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.remote-latest {
+  padding: 6px 7px;
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  border-radius: 7px;
+  background: rgba(56, 189, 248, 0.05);
+}
+
+.remote-latest code {
+  display: block;
+  color: #7dd3fc;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+}
+
+.remote-latest strong {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.remote-empty {
+  padding: 6px 7px;
+  border: 1px dashed var(--border);
+  border-radius: 7px;
+  color: var(--faint);
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.remote-empty code {
+  color: var(--muted);
+}
+
+@media (max-width: 1100px) {
+  .git-panel {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .remote-card {
+    grid-column: 1 / -1;
+  }
+
+  .history-section {
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 800px) {
+  .git-panel {
+    grid-template-columns: 1fr;
+  }
+}
